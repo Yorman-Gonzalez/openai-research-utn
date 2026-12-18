@@ -427,8 +427,9 @@ ul {
   .hero-title {
     font-size: 56px;
   }
+}
 
 a:hover,
 button:hover {
   opacity: 0.8;
-}}
+}
